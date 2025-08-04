@@ -1,0 +1,58 @@
+Available interfaces:
+ [0] WAN Miniport (Network Monitor)
+ [1] WAN Miniport (IPv6)
+ [2] WAN Miniport (IP)
+ [3] Intel(R) Dual Band Wireless-AC 7265
+ [4] Bluetooth Device (Personal Area Network)
+ [5] Microsoft Wi-Fi Direct Virtual Adapter #2
+ [6] Intel(R) Ethernet Connection (3) I218-LM
+ [7] Microsoft Wi-Fi Direct Virtual Adapter
+ [8] VirtualBox Host-Only Ethernet Adapter
+ [9] Adapter for loopback traffic capture
+ [10] TAP-ProtonVPN Windows Adapter V9
+ [11] Wintun Userspace Tunnel
+Select the interface number to capture from: 6
+[*] Using device: Intel(R) Ethernet Connection (3) I218-LM
+[*] Starting packet capture...
+[Congestion Monitor] Packets: 0 SYNs: 0 ACKs: 0 => Congestion Level: LOW
+[Congestion Monitor] Packets: 27 SYNs: 11 ACKs: 14 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 7 SYNs: 1 ACKs: 3 => Congestion Level: MODERATE
+[Congestion Monitor] Packets: 8 SYNs: 2 ACKs: 4 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 16 SYNs: 6 ACKs: 10 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 10 SYNs: 4 ACKs: 4 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 0 SYNs: 0 ACKs: 0 => Congestion Level: LOW
+[Congestion Monitor] Packets: 22 SYNs: 8 ACKs: 12 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 9 SYNs: 3 ACKs: 4 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 0 SYNs: 0 ACKs: 0 => Congestion Level: LOW
+[Congestion Monitor] Packets: 24 SYNs: 8 ACKs: 13 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 3 SYNs: 1 ACKs: 1 => Congestion Level: MODERATE
+[Congestion Monitor] Packets: 8 SYNs: 2 ACKs: 4 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 13 SYNs: 7 ACKs: 7 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 13 SYNs: 3 ACKs: 6 => Congestion Level: MODERATE
+[Congestion Monitor] Packets: 8 SYNs: 2 ACKs: 4 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 27 SYNs: 8 ACKs: 20 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 21 SYNs: 6 ACKs: 13 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 5 SYNs: 3 ACKs: 3 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 22 SYNs: 6 ACKs: 12 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 31 SYNs: 6 ACKs: 24 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 11 SYNs: 1 ACKs: 10 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 11 SYNs: 3 ACKs: 9 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 25 SYNs: 6 ACKs: 16 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 21 SYNs: 3 ACKs: 18 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 8 SYNs: 2 ACKs: 4 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 22 SYNs: 8 ACKs: 12 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 3 SYNs: 1 ACKs: 2 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 63 SYNs: 13 ACKs: 47 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 3 SYNs: 1 ACKs: 1 => Congestion Level: MODERATE
+[Congestion Monitor] Packets: 9 SYNs: 2 ACKs: 4 => Congestion Level: MODERATE
+[Congestion Monitor] Packets: 14 SYNs: 6 ACKs: 8 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 12 SYNs: 4 ACKs: 6 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 30 SYNs: 4 ACKs: 25 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 38 SYNs: 6 ACKs: 31 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 11 SYNs: 4 ACKs: 5 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 2 SYNs: 2 ACKs: 1 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 15 SYNs: 5 ACKs: 9 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 26 SYNs: 3 ACKs: 20 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 7 SYNs: 0 ACKs: 4 => Congestion Level: MODERATE
+[Congestion Monitor] Packets: 16 SYNs: 5 ACKs: 8 => Congestion Level: HIGH
+[Congestion Monitor] Packets: 25 SYNs: 7 ACKs: 19 => Congestion Level: HIGH
